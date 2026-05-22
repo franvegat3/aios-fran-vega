@@ -4,8 +4,6 @@ Un kit gratuito en español, con licencia MIT, que convierte Claude Code en tu *
 
 El kit se personaliza solo: corres `/onboard` (una entrevista de 7 preguntas) y luego tienes dos habilidades recurrentes (`/audit` y `/level-up`) para seguir construyendo apalancamiento semana tras semana.
 
-> Este repositorio es una adaptación al español del kit [AIS-OS](https://github.com/nateherkai/AIS-OS) de Nate Herk, traducido y enfocado a operadores hispanohablantes por **Fran Vega**. Ver [créditos](#créditos-y-atribución) abajo.
-
 ---
 
 ## La prueba ácida
